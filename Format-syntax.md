@@ -1,0 +1,34 @@
+### This section explains how to use format syntax
+
+Time format is a string that may contain special symbols, such as:
+* **H** - represents hours
+* **M** - represents minutes
+* **S** - represents seconds
+* **L** - represents either milliseconds or hundredths of second or tenths of second (detailed explanation later)
+
+For example, let's consider a format like **MM:SS**. It contains minutes and seconds. If the current time is 1 minute and 37 seconds result of formatting will be **01:37**. If the current time is 1 hour, 2 minutes and 9 seconds, result will be **122:09** and so on.
+
+If you need to use special format characters (**H**, **M**, **S**, or **L**) as a plain text, you can put the escape symbol before these symbols **#**.
+
+For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the result will be **02H 47M**.
+
+
+#### Some examples of formatting:
+
+|       Format       |  Time(milliseconds) |      Output       |
+| ------------------ | --------------------| ----------------- |
+|       MM:SS        |        11478        |       00:11       |
+|       MM:SS        |        146229       |       02:26       |
+|       MM:SS        |        8246387      |      137:26       |
+|                    |                     |                   |
+|      MMm SSs       |        11478        |      00m 11s      |
+|      MMm SSs       |        146229       |      02m 26s      |
+|      MMm SSs       |        8246387      |      137m 26s     |
+|                    |                     |                   |
+|       HH:MM        |        394724       |       00:06       |
+|       HH:MM        |        8262249      |       02:17       |
+|       HH:MM        |        71476396     |       19:51       |
+|                    |                     |                   |
+| HH#H MM#M and SS#S |        394724       |  00H 06M and 34S  |
+| HH#H MM#M and SS#S |        8262249      |  02H 17M and 42S  |
+| HH#H MM#M and SS#S |        71476396     |  19H 51M and 16S  |
