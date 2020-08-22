@@ -16,7 +16,7 @@ For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the 
 #### Some examples of formatting:
 
 |       Format       |  Time(milliseconds) |      Output       |
-| ------------------ | --------------------| ----------------- |
+|:------------------:|:-------------------:|:-----------------:|
 |       MM:SS        |        11478        |       00:11       |
 |       MM:SS        |        146229       |       02:26       |
 |       MM:SS        |        8246387      |      137:26       |
