@@ -34,7 +34,7 @@ For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the 
 | HH#H MM#M and SS#S |        8262249       |  02H 17M and 42S  |
 | HH#H MM#M and SS#S |        71476396      |  19H 51M and 16S  |
 
-### 2. **L** character
+### 2. "L" character
 
 Character **L** can be formatted as milliseconds, hundredths of second or tenths of second.
 
@@ -42,7 +42,8 @@ If there is no other special symbols but then **L** is formatted as milliseconds
 
 Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 milliseconds). In this case, since the amount of **L** characters in the format is 2, last digit of 698 milliseconds will be omitted, and the result will be "0:36.69". 
 
-#### Examples of formatting with **L** symbol:
+#### Examples of formatting with **L** character:
+
 
 |   Format    |  Time (milliseconds)  |  Output   |
 |:-----------:|:---------------------:|:---------:|
@@ -66,17 +67,18 @@ Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 millis
 |    LLLL     |         1322          |   1322    |
 |    LLLL     |         15991         |   15991   |
 
+
 ### 3. Invalid formats
 
 Some formats are invalid. There are three types of such formats:
- <p>
- 1. Formats that don't contain any special characters ("H", "M", "S" or "L").
- </p>
- <p>
- 2. Formats that contain same special symbols in different positions. Example: "HH:HH",
- or "MM:SS ML" (See {@link timerx.exceptions.NonContiguousFormatSymbolsException} for
- more detailed explanation)
- </p>
- <p>
- 3. Formats that contain <b>incompatible</b> symbols together. To find out what is
- incompatible symbols, see {@link timerx.exceptions.IllegalSymbolsCombinationException}
+
+1. Formats that don't contain any special characters ("H", "M", "S" or "L").
+
+2. Formats that contain same special symbols separately, like "HH:HH" or "MM:SS ML". Those formats are invalid there is no unambiguous way to replace special symbols with corresponding time. Keep in mind that same special symbols can be placed together, but not separately ("MMM:SSS" - is correct format, "MM:SS:MM" - not)
+
+3. Formats that contain special symbols in are in unacceptable combination:
+  * Input format has hours with seconds or milliseconds, but does not have minutes
+  * Input format has hours, minutes, and milliseconds, but does not have seconds
+  * Input format has minutes and milliseconds, but does not have seconds
+
+Such formats are considered wrong, because there is no definite way to format remaining time, and they have virtually zero utility as well.
