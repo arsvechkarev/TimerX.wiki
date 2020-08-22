@@ -6,7 +6,7 @@ Format is a string that may contain special symbols, such as:
 * **H** - hours
 * **M** - minutes
 * **S** - seconds
-* **L** - either milliseconds or hundredths of second or tenths of second (detailed explanation [later][3])
+* **L** - either milliseconds or hundredths of second or tenths of second (detailed explanation later)
 
 For example, let's consider a format like **MM:SS**. It contains minutes and seconds. If the current time is 1 minute and 37 seconds result of formatting will be **01:37**. If the current time is 1 hour, 2 minutes and 9 seconds, result will be **122:09** and so on.
 
@@ -68,7 +68,7 @@ Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 millis
 |      LLLL       |         15991         |    15991   |
 
 
-[3]### 3. Invalid formats
+### 3. Invalid formats
 
 Some formats are invalid. There are three types of such formats:
 
