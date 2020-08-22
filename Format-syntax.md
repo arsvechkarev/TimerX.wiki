@@ -10,7 +10,7 @@ Format is a string that may contain special symbols, such as:
 
 For example, let's consider a format like **MM:SS**. It contains minutes and seconds. If the current time is 1 minute and 37 seconds result of formatting will be **01:37**. If the current time is 1 hour, 2 minutes and 9 seconds, result will be **122:09** and so on.
 
-If you need to use special format characters (**H**, **M**, **S**, or **L**) as a plain text, you can put the escape symbol before these symbols **#**.
+If you need to use special format characters (**H**, **M**, **S**, or **L**) as a plain text, you can put escape symbol **#** before them.
 
 For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the result will be **02H 47M**.
 
@@ -38,7 +38,7 @@ For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the 
 
 Character **L** can be formatted as milliseconds, hundredths of second or tenths of second.
 
-If there is no other special symbols but then **L** is formatted as milliseconds. If there is other special symbols, then **L** is formatted depending on how many **L** characters in the format. If there is one character - it is formatted as tenths of second, two - hundredths of second, three and more - milliseconds. 
+If there is no other special symbols then **L** is formatted as milliseconds. If there is other special symbols, then **L** is formatted depending on how many **L** characters are in the format. If there is one character - it is formatted as tenths of second, two - hundredths of second, three and more - milliseconds. 
 
 Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 milliseconds). In this case, since the amount of **L** characters in the format is 2, last digit of 698 milliseconds will be omitted, and the result will be "0:36.69". 
 
