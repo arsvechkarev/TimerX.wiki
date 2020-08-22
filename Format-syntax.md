@@ -40,7 +40,8 @@ If there is no other special symbols but then **L** is formatted as milliseconds
 
 Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 milliseconds). In this case, since the amount of **L** characters in the format is 2, last digit of 698 milliseconds will be omitted, and the result will be "0:36.69". 
 
-Examples of formatting with **L** symbol:
+#### Examples of formatting with **L** symbol:
+
 |   Format    |  Time(milliseconds)  |  Output   |
 |:-----------:|:--------------------:|:---------:|
 |    SS:L     |         367          |   00:3    |
