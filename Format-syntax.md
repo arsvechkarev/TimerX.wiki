@@ -45,27 +45,27 @@ Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 millis
 #### Examples of formatting with **L** character:
 
 
-|   Format    |  Time (milliseconds)  |  Output   |
-|:-----------:|:---------------------:|:---------:|
-|    SS:L     |         367           |   00:3    |
-|    SS:L     |         1322          |   01:3    |
-|    SS:L     |         15991         |   15:9    |
-|             |                       |           |
-|    SS:LL    |         367           |   00:36   |
-|    SS:LL    |         1322          |   01:32   |
-|    SS:LL    |         15991         |   15:99   |
-|             |                       |           |
-|    SS:LLL   |         367           |  00:367   |
-|    SS:LLL   |         1322          |  01:322   |
-|    SS:LLL   |         15991         |  15:991   |
-|             |                       |           |
-|    SS:LLLL  |         367           |  00:0367  |
-|    SS:LLLL  |         1322          |  01:0322  |
-|    SS:LLLL  |         15991         |  15:0991  |
-|             |                       |           |
-|    LLLL     |         367           |   0367    |
-|    LLLL     |         1322          |   1322    |
-|    LLLL     |         15991         |   15991   |
+|     Format      |  Time (milliseconds)  |   Output   |
+|:---------------:|:---------------------:|:----------:|
+|      SS:L       |         367           |    00:3    |
+|      SS:L       |         1322          |    01:3    |
+|      SS:L       |         15991         |    15:9    |
+|                 |                       |            |
+|      SS:LL      |         367           |    00:36   |
+|      SS:LL      |         1322          |    01:32   |
+|      SS:LL      |         15991         |    15:99   |
+|                 |                       |            |
+|      SS:LLL     |         367           |   00:367   |
+|      SS:LLL     |         1322          |   01:322   |
+|      SS:LLL     |         15991         |   15:991   |
+|                 |                       |            |
+|      SS:LLLL    |         367           |   00:0367  |
+|      SS:LLLL    |         1322          |   01:0322  |
+|      SS:LLLL    |         15991         |   15:0991  |
+|                 |                       |            |
+|      LLLL       |         367           |    0367    |
+|      LLLL       |         1322          |    1322    |
+|      LLLL       |         15991         |    15991   |
 
 
 ### 3. Invalid formats
