@@ -1,10 +1,12 @@
-### This section explains how to use format syntax
+## This section explains how to use format syntax
 
-Time format is a string that may contain special symbols, such as:
-* **H** - represents hours
-* **M** - represents minutes
-* **S** - represents seconds
-* **L** - represents either milliseconds or hundredths of second or tenths of second (detailed explanation later)
+### 1. Basics of formatting
+
+Format is a string that may contain special symbols, such as:
+* **H** - hours
+* **M** - minutes
+* **S** - seconds
+* **L** - either milliseconds or hundredths of second or tenths of second (detailed explanation later)
 
 For example, let's consider a format like **MM:SS**. It contains minutes and seconds. If the current time is 1 minute and 37 seconds result of formatting will be **01:37**. If the current time is 1 hour, 2 minutes and 9 seconds, result will be **122:09** and so on.
 
@@ -12,8 +14,7 @@ If you need to use special format characters (**H**, **M**, **S**, or **L**) as 
 
 For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the result will be **02H 47M**.
 
-
-#### Some examples of formatting:
+##### Some examples of formatting:
 
 |       Format       |  Time (milliseconds) |      Output       |
 |:------------------:|:-------------------_:|:-----------------:|
@@ -33,6 +34,7 @@ For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the 
 | HH#H MM#M and SS#S |        8262249       |  02H 17M and 42S  |
 | HH#H MM#M and SS#S |        71476396      |  19H 51M and 16S  |
 
+### 2. **L** character
 
 Character **L** can be formatted as milliseconds, hundredths of second or tenths of second.
 
@@ -64,7 +66,9 @@ Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 millis
 |    LLLL     |         1322          |   1322    |
 |    LLLL     |         15991         |   15991   |
 
-Some formats are unacceptable. There are three types of such formats:
+### 3. Invalid formats
+
+Some formats are invalid. There are three types of such formats:
  <p>
  1. Formats that don't contain any special characters ("H", "M", "S" or "L").
  </p>
