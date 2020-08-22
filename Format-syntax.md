@@ -17,7 +17,7 @@ For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the 
 ##### Some examples of formatting:
 
 |       Format       |  Time (milliseconds) |      Output       |
-|:------------------:|:-------------------_:|:-----------------:|
+|:------------------:|:--------------------:|:-----------------:|
 |       MM:SS        |        11478         |       00:11       |
 |       MM:SS        |        146229        |       02:26       |
 |       MM:SS        |        8246387       |      137:26       |
@@ -77,8 +77,8 @@ Some formats are invalid. There are three types of such formats:
 2. Formats that contain same special symbols separately, like "HH:HH" or "MM:SS ML". Those formats are invalid there is no unambiguous way to replace special symbols with corresponding time. Keep in mind that same special symbols can be placed together, but not separately ("MMM:SSS" - is correct format, "MM:SS:MM" - not)
 
 3. Formats that contain special symbols in are in unacceptable combination:
-  * Input format has hours with seconds or milliseconds, but does not have minutes
-  * Input format has hours, minutes, and milliseconds, but does not have seconds
-  * Input format has minutes and milliseconds, but does not have seconds
+    * Input format has hours with seconds or milliseconds, but does not have minutes
+    * Input format has hours, minutes, and milliseconds, but does not have seconds
+    * Input format has minutes and milliseconds, but does not have seconds
 
 Such formats are considered wrong, because there is no definite way to format remaining time, and they have virtually zero utility as well.
