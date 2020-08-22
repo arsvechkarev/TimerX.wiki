@@ -15,23 +15,23 @@ For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the 
 
 #### Some examples of formatting:
 
-|       Format       |  Time(milliseconds) |      Output       |
-|:------------------:|:-------------------:|:-----------------:|
-|       MM:SS        |        11478        |       00:11       |
-|       MM:SS        |        146229       |       02:26       |
-|       MM:SS        |        8246387      |      137:26       |
-|                    |                     |                   |
-|      MMm SSs       |        11478        |      00m 11s      |
-|      MMm SSs       |        146229       |      02m 26s      |
-|      MMm SSs       |        8246387      |      137m 26s     |
-|                    |                     |                   |
-|       HH:MM        |        394724       |       00:06       |
-|       HH:MM        |        8262249      |       02:17       |
-|       HH:MM        |        71476396     |       19:51       |
-|                    |                     |                   |
-| HH#H MM#M and SS#S |        394724       |  00H 06M and 34S  |
-| HH#H MM#M and SS#S |        8262249      |  02H 17M and 42S  |
-| HH#H MM#M and SS#S |        71476396     |  19H 51M and 16S  |
+|       Format       |  Time (milliseconds) |      Output       |
+|:------------------:|:-------------------_:|:-----------------:|
+|       MM:SS        |        11478         |       00:11       |
+|       MM:SS        |        146229        |       02:26       |
+|       MM:SS        |        8246387       |      137:26       |
+|                    |                      |                   |
+|      MMm SSs       |        11478         |      00m 11s      |
+|      MMm SSs       |        146229        |      02m 26s      |
+|      MMm SSs       |        8246387       |      137m 26s     |
+|                    |                      |                   |
+|       HH:MM        |        394724        |       00:06       |
+|       HH:MM        |        8262249       |       02:17       |
+|       HH:MM        |        71476396      |       19:51       |
+|                    |                      |                   |
+| HH#H MM#M and SS#S |        394724        |  00H 06M and 34S  |
+| HH#H MM#M and SS#S |        8262249       |  02H 17M and 42S  |
+| HH#H MM#M and SS#S |        71476396      |  19H 51M and 16S  |
 
 
 Character **L** can be formatted as milliseconds, hundredths of second or tenths of second.
@@ -42,27 +42,27 @@ Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 millis
 
 #### Examples of formatting with **L** symbol:
 
-|   Format    |  Time(milliseconds)  |  Output   |
-|:-----------:|:--------------------:|:---------:|
-|    SS:L     |         367          |   00:3    |
-|    SS:L     |         1322         |   01:3    |
-|    SS:L     |         15991        |   15:9    |
-|             |                      |           |
-|    SS:LL    |         367          |   00:36   |
-|    SS:LL    |         1322         |   01:32   |
-|    SS:LL    |         15991        |   15:99   |
-|             |                      |           |
-|    SS:LLL   |         367          |  00:367   |
-|    SS:LLL   |         1322         |  01:322   |
-|    SS:LLL   |         15991        |  15:991   |
-|             |                      |           |
-|    SS:LLLL  |         367          |  00:0367  |
-|    SS:LLLL  |         1322         |  01:0322  |
-|    SS:LLLL  |         15991        |  15:0991  |
-|             |                      |           |
-|    LLLL     |         367          |   0367    |
-|    LLLL     |         1322         |   1322    |
-|    LLLL     |         15991        |   15991   |
+|   Format    |  Time (milliseconds)  |  Output   |
+|:-----------:|:---------------------:|:---------:|
+|    SS:L     |         367           |   00:3    |
+|    SS:L     |         1322          |   01:3    |
+|    SS:L     |         15991         |   15:9    |
+|             |                       |           |
+|    SS:LL    |         367           |   00:36   |
+|    SS:LL    |         1322          |   01:32   |
+|    SS:LL    |         15991         |   15:99   |
+|             |                       |           |
+|    SS:LLL   |         367           |  00:367   |
+|    SS:LLL   |         1322          |  01:322   |
+|    SS:LLL   |         15991         |  15:991   |
+|             |                       |           |
+|    SS:LLLL  |         367           |  00:0367  |
+|    SS:LLLL  |         1322          |  01:0322  |
+|    SS:LLLL  |         15991         |  15:0991  |
+|             |                       |           |
+|    LLLL     |         367           |   0367    |
+|    LLLL     |         1322          |   1322    |
+|    LLLL     |         15991         |   15991   |
 
 Some formats are unacceptable. There are three types of such formats:
  <p>
