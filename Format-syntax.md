@@ -2,13 +2,13 @@
 
 ### 1. Basics of formatting
 
-Format is a string that may contain special symbols, such as:
+**Format** is a string that may contain special symbols, such as:
 * **H** - hours
 * **M** - minutes
 * **S** - seconds
-* **L** - either milliseconds or hundredths of second or tenths of second (detailed explanation later)
+* **L** - either milliseconds or hundredths of a second or tenths of a second (detailed explanation later)
 
-For example, let's consider a format like **MM:SS**. It contains minutes and seconds. If the current time is 1 minute and 37 seconds result of formatting will be **01:37**. If the current time is 1 hour, 2 minutes and 9 seconds, result will be **122:09** and so on.
+For example, let's consider a format like **MM:SS**. It contains minutes and seconds. If the current time is 1 minute and 37 seconds, then the result of formatting will be **01:37**. If the current time is 1 hour, 2 minutes and 9 seconds, the result will be **122:09** and so on.
 
 If you need to use special format characters (**H**, **M**, **S**, or **L**) as a plain text, you can put escape symbol **#** before them.
 
@@ -36,9 +36,9 @@ For example, if the format is **HH#H MM#M** and time is 2 hours 47 minutes, the 
 
 ### 2. "L" character
 
-Character **L** can be formatted as milliseconds, hundredths of second or tenths of second.
+Character **L** can be formatted as milliseconds, hundredths of a second or tenths of a second.
 
-If there is no other special symbols then **L** is formatted as milliseconds. If there is other special symbols, then **L** is formatted depending on how many **L** characters are in the format. If there is one character - it is formatted as tenths of second, two - hundredths of second, three and more - milliseconds. 
+If there are no other special symbols, then **L** is formatted as milliseconds. If there are other special symbols, then **L** is formatted depending on how many **L** characters are there in the format. If there is one character — it is formatted as tenths of a second, two - hundredths of a second, three and more — milliseconds. 
 
 Consider format "M:SS.LL" and time 36698 milliseconds (36 seconds and 698 milliseconds). In this case, since the amount of **L** characters in the format is 2, last digit of 698 milliseconds will be omitted, and the result will be "0:36.69". 
 
@@ -77,8 +77,8 @@ Some formats are invalid. There are three types of such formats:
 * Formats that contain same special symbols separately, like "HH:HH" or "MM:SS ML". Those formats are invalid there is no unambiguous way to replace special symbols with corresponding time. Keep in mind that same special symbols can be placed together, but not separately ("MMM:SSS" - is correct format, "MM:SS:MM" - not)
 
 * Formats that contain special symbols in are in unacceptable combination:
-    - Input format has hours with seconds or milliseconds, but does not have minutes
-    - Input format has hours, minutes, and milliseconds, but does not have seconds
-    - Input format has minutes and milliseconds, but does not have seconds
+    - Input format has hours with seconds or milliseconds, but does not have minutes.
+    - Input format has hours, minutes, and milliseconds, but does not have seconds.
+    - Input format has minutes and milliseconds, but does not have seconds.
 
-   Such formats are considered wrong, because there is no definite way to format remaining time, and they have virtually zero utility as well.
+   Such formats are considered wrong, because there is no definite way to format remaining time.
